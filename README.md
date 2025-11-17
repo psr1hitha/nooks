@@ -1,16 +1,2 @@
 # nooks_app
-
-A new Flutter project.
-
-## Getting Started
-
-This project is a starting point for a Flutter application.
-
-A few resources to get you started if this is your first Flutter project:
-
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+A book recommendation app that helps users discover what to read next by matching their interests with curated suggestions. The app typically lets users rate books, track what they’ve read, browse genres, and get personalized picks based on reading history or preferences. Some versions also include community reviews, reading lists, and search features to explore new authors or series. Overall, it streamlines the process of finding books that actually fit a user’s taste instead of relying on random guesses.
