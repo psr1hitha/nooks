@@ -1,0 +1,7 @@
+{
+  "public": ".",
+  "single": true,
+  "rewrites": [
+    { "source": "/", "destination": "/welcome.html" }
+  ]
+}

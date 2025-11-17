@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>nooks - Profile</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap');
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        .horizontal-scroll-container {
+            -webkit-overflow-scrolling: touch;
+            scrollbar-width: none;
+            -ms-overflow-style: none;
+        }
+        .horizontal-scroll-container::-webkit-scrollbar {
+            display: none;
+        }
+    </style>
+</head>
+<body class="bg-amber-50 text-gray-900 min-h-screen p-4">
+
+    <!-- Main Container -->
+    <div class="max-w-7xl mx-auto py-8">
+        <!-- Header -->
+        <header class="flex flex-col md:flex-row items-center justify-between mb-8">
+            <div class="flex items-center space-x-4">
+                <a href="#" class="text-3xl font-bold text-transparent bg-clip-text bg-gradient-to-r from-red-500 to-orange-500">nooks</a>
+                <h1 class="text-2xl font-bold text-gray-800">My Boards</h1>
+            </div>
+            <div class="mt-4 md:mt-0 flex items-center space-x-4">
+                <a href="#" class="px-6 py-2 rounded-full border border-gray-300 text-gray-700 hover:bg-gray-100 transition-colors font-medium">
+                    Profile Settings
+                </a>
+            </div>
+        </header>
+
+        <!-- User Profile & Preferences Section -->
+        <div class="bg-white p-6 rounded-3xl shadow-lg mb-8 flex flex-col sm:flex-row items-center sm:items-start space-y-4 sm:space-y-0 sm:space-x-8">
+            <div class="flex-shrink-0">
+                <div class="w-24 h-24 rounded-full bg-orange-200 flex items-center justify-center text-orange-600 font-bold text-3xl">JS</div>
+            </div>
+            <div class="text-center sm:text-left">
+                <h2 class="text-3xl font-bold text-gray-800 mb-1">Nabiha Chowdhury</h2>
+                <p class="text-gray-600 mb-4">Finding my next great read, one nook at a time.</p>
+                
+                <h3 class="font-semibold text-gray-700 mb-2">My Top Genres</h3>
+                <div class="flex flex-wrap gap-2 justify-center sm:justify-start">
+                    <span class="bg-yellow-100 text-yellow-800 text-sm font-medium px-3 py-1 rounded-full">Fantasy</span>
+                    <span class="bg-red-100 text-red-800 text-sm font-medium px-3 py-1 rounded-full">Mystery</span>
+                    <span class="bg-orange-100 text-orange-800 text-sm font-medium px-3 py-1 rounded-full">Thriller</span>
+                    <span class="bg-rose-100 text-rose-800 text-sm font-medium px-3 py-1 rounded-full">Sci-Fi</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Boards Section -->
+        <div class="mb-8">
+            <h2 class="text-2xl font-bold text-gray-800 mb-4">My Reading Boards</h2>
+            <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6">
+                <!-- Board Card 1 -->
+                <div class="relative group bg-white p-4 rounded-xl shadow-lg hover:shadow-xl transition-shadow">
+                    <h3 class="text-lg font-semibold text-gray-800 mb-2">Sci-Fi Classics</h3>
+                    <div class="grid grid-cols-2 gap-2">
+                        <div class="aspect-[2/3] rounded-lg bg-yellow-400"></div>
+                        <div class="aspect-[2/3] rounded-lg bg-red-400"></div>
+                        <div class="aspect-[2/3] rounded-lg bg-orange-400"></div>
+                        <div class="aspect-[2/3] rounded-lg bg-rose-400"></div>
+                    </div>
+                    <div class="absolute inset-0 bg-gray-900 bg-opacity-50 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity rounded-xl">
+                        <a href="#" class="px-4 py-2 bg-white text-gray-800 rounded-full font-medium">View Board</a>
+                    </div>
+                </div>
+
+                <!-- Board Card 2 -->
+                <div class="relative group bg-white p-4 rounded-xl shadow-lg hover:shadow-xl transition-shadow">
+                    <h3 class="text-lg font-semibold text-gray-800 mb-2">Fantasy Epics</h3>
+                    <div class="grid grid-cols-2 gap-2">
+                        <div class="aspect-[2/3] rounded-lg bg-purple-400"></div>
+                        <div class="aspect-[2/3] rounded-lg bg-blue-400"></div>
+                        <div class="aspect-[2/3] rounded-lg bg-green-400"></div>
+                        <div class="aspect-[2/3] rounded-lg bg-indigo-400"></div>
+                    </div>
+                    <div class="absolute inset-0 bg-gray-900 bg-opacity-50 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity rounded-xl">
+                        <a href="#" class="px-4 py-2 bg-white text-gray-800 rounded-full font-medium">View Board</a>
+                    </div>
+                </div>
+                
+                <!-- Board Card 3 -->
+                <div class="relative group bg-white p-4 rounded-xl shadow-lg hover:shadow-xl transition-shadow">
+                    <h3 class="text-lg font-semibold text-gray-800 mb-2">Mysteries & Thrillers</h3>
+                    <div class="grid grid-cols-2 gap-2">
+                        <div class="aspect-[2/3] rounded-lg bg-teal-400"></div>
+                        <div class="aspect-[2/3] rounded-lg bg-cyan-400"></div>
+                        <div class="aspect-[2/3] rounded-lg bg-sky-400"></div>
+                        <div class="aspect-[2/3] rounded-lg bg-violet-400"></div>
+                    </div>
+                    <div class="absolute inset-0 bg-gray-900 bg-opacity-50 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity rounded-xl">
+                        <a href="#" class="px-4 py-2 bg-white text-gray-800 rounded-full font-medium">View Board</a>
+                    </div>
+                </div>
+
+                <!-- "Create New Board" Card -->
+                <div class="flex items-center justify-center bg-white p-4 rounded-xl shadow-lg border-2 border-dashed border-gray-300 hover:border-orange-500 transition-colors">
+                    <a href="#" class="flex flex-col items-center justify-center text-center text-gray-500 hover:text-orange-500 transition-colors space-y-2">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-10 w-10" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4v16m8-8H4" />
+                        </svg>
+                        <span class="font-medium">Create New Board</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Recently Viewed Section -->
+        <div>
+            <h2 class="text-2xl font-bold text-gray-800 mb-4">Recently Viewed</h2>
+            <div class="horizontal-scroll-container flex space-x-4 overflow-x-auto pb-4">
+                <!-- Recently Viewed Book Card 1 -->
+                <div class="flex-shrink-0 w-32 md:w-40 rounded-xl overflow-hidden shadow-lg">
+                    <div class="aspect-[2/3] w-full bg-yellow-200"></div>
+                    <div class="p-2 bg-white text-center">
+                        <h4 class="text-sm font-semibold text-gray-800 truncate">Book Title 1</h4>
+                        <p class="text-xs text-gray-500 truncate">Author Name</p>
+                    </div>
+                </div>
+
+                <!-- Recently Viewed Book Card 2 -->
+                <div class="flex-shrink-0 w-32 md:w-40 rounded-xl overflow-hidden shadow-lg">
+                    <div class="aspect-[2/3] w-full bg-red-200"></div>
+                    <div class="p-2 bg-white text-center">
+                        <h4 class="text-sm font-semibold text-gray-800 truncate">Book Title 2</h4>
+                        <p class="text-xs text-gray-500 truncate">Author Name</p>
+                    </div>
+                </div>
+
+                <!-- Recently Viewed Book Card 3 -->
+                <div class="flex-shrink-0 w-32 md:w-40 rounded-xl overflow-hidden shadow-lg">
+                    <div class="aspect-[2/3] w-full bg-orange-200"></div>
+                    <div class="p-2 bg-white text-center">
+                        <h4 class="text-sm font-semibold text-gray-800 truncate">Book Title 3</h4>
+                        <p class="text-xs text-gray-500 truncate">Author Name</p>
+                    </div>
+                </div>
+
+                <!-- Recently Viewed Book Card 4 -->
+                <div class="flex-shrink-0 w-32 md:w-40 rounded-xl overflow-hidden shadow-lg">
+                    <div class="aspect-[2/3] w-full bg-rose-200"></div>
+                    <div class="p-2 bg-white text-center">
+                        <h4 class="text-sm font-semibold text-gray-800 truncate">Book Title 4</h4>
+                        <p class="text-xs text-gray-500 truncate">Author Name</p>
+                    </div>
+                </div>
+
+                <!-- Recently Viewed Book Card 5 -->
+                <div class="flex-shrink-0 w-32 md:w-40 rounded-xl overflow-hidden shadow-lg">
+                    <div class="aspect-[2/3] w-full bg-yellow-200"></div>
+                    <div class="p-2 bg-white text-center">
+                        <h4 class="text-sm font-semibold text-gray-800 truncate">Book Title 5</h4>
+                        <p class="text-xs text-gray-500 truncate">Author Name</p>
+                    </div>
+                </div>
+
+                <div class="flex-shrink-0 w-32 md:w-40 rounded-xl overflow-hidden shadow-lg">
+                    <div class="aspect-[2/3] w-full bg-rose-200"></div>
+                    <div class="p-2 bg-white text-center">
+                        <h4 class="text-sm font-semibold text-gray-800 truncate">Book Title 4</h4>
+                        <p class="text-xs text-gray-500 truncate">Author Name</p>
+                    </div>
+                </div>
+
+                 <div class="flex-shrink-0 w-32 md:w-40 rounded-xl overflow-hidden shadow-lg">
+                    <div class="aspect-[2/3] w-full bg-orange-200"></div>
+                    <div class="p-2 bg-white text-center">
+                        <h4 class="text-sm font-semibold text-gray-800 truncate">Book Title 3</h4>
+                        <p class="text-xs text-gray-500 truncate">Author Name</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+</body>
+</html>
