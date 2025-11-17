@@ -179,7 +179,6 @@ class _ChatScreenState extends State<ChatScreen> {
 
   // API Configuration
   final String apiKey = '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';
-  final bool useFakeResponses = false; // Set to false to use real API
 
   @override
   void dispose() {
@@ -217,21 +216,7 @@ class _ChatScreenState extends State<ChatScreen> {
 
     _scrollToBottom();
 
-    if (useFakeResponses) {
-      await Future.delayed(const Duration(milliseconds: 1500));
-
-      const aiResponse =
-          "I'm here to help you discover great books! What are you interested in reading?";
-
-      setState(() {
-        _messages.add(Message(
-          text: aiResponse,
-          isUser: false,
-          timestamp: DateTime.now(),
-        ));
-        _isLoading = false;
-      });
-    } else {
+    if {
       try {
         final response = await http.post(
           Uri.parse('https://api.openai.com/v1/responses'),
