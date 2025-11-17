@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Book App</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Skip link for accessibility -->
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <div class="phone-frame">
+
+  <!-- Top navigation -->
+  <header class="site-header">
+    <div class="brand">
+      <img src="images/book-icon.png" alt="logo" class="brand-icon" />
+      <!--<span class="brand-icon">📚</span>-->
+      <span class="brand-text">Book Finder</span>
+    </div>
+
+    <button
+      class="nav-toggle"
+      aria-controls="primary-nav"
+      aria-expanded="false"
+    >
+      <span class="sr-only">Toggle navigation</span>
+      <span class="nav-toggle-bar"></span>
+      <span class="nav-toggle-bar"></span>
+      <span class="nav-toggle-bar"></span>
+    </button>
+
+    <nav id="primary-nav" class="primary-nav">
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#top-searched">Top searched</a></li>
+        <li><a href="#categories">Browse categories</a></li>
+        <li><a href="#featured">Featured book</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- Search + hero section (maps to first screen) -->
+    <section id="home" class="section section--hero">
+      <form class="search-bar" action="#" method="get">
+        <label class="sr-only" for="search-input">Search for your next book</label>
+        <input
+          id="search-input"
+          type="search"
+          name="q"
+          placeholder="Search for your next book"
+        />
+      </form>
+
+      <section id="top-searched" class="section-block">
+        <header class="section-header">
+          <h2>Top searched books</h2>
+        </header>
+        <div class="card-grid">
+          <article class="book-card"></article>
+          <article class="book-card book-card--accent-1"></article>
+          <article class="book-card book-card--accent-2"></article>
+        </div>
+      </section>
+
+      <section id="categories" class="section-block">
+        <header class="section-header">
+          <h2>Browse categories</h2>
+        </header>
+        <div class="card-grid card-grid--wrap">
+        <!-- 1: orange -->
+  <article class="book-card book-card--accent-2"></article>
+
+  <!-- 2: yellow -->
+  <article class="book-card book-card--accent-1"></article>
+
+  <!-- 3: pink -->
+  <article class="book-card book-card--accent-3"></article>
+
+  <!-- 4: pink -->
+  <article class="book-card book-card--accent-3"></article>
+
+  <!-- 5: yellow -->
+  <article class="book-card book-card--accent-1"></article>
+
+  <!-- 6: orange -->
+  <article class="book-card book-card--accent-2"></article>
+        <!--<div class="card-grid card-grid--wrap">
+          <button class="category-card"></button>
+          <button class="category-card category-card--accent-1"></button>
+          <button class="category-card category-card--accent-2"></button>
+          <button class="category-card"></button>
+          <button class="category-card category-card--accent-1"></button>
+          <button class="category-card category-card--accent-2"></button>
+        -->
+        </div>
+      </section>
+    </section>
+
+    <!-- Featured book / “If you like this…” (second screen) -->
+    <!--<section id="featured" class="section section--featured"> 
+      <section class="section-block featured-section">
+      <header class="section-header">
+        <h2>Featured book</h2>
+        <div class="rating" aria-label="4 out of 5 stars">
+          ★★★★☆
+        </div>
+
+      </header>
+      </section>
+
+      <div class="featured-layout">
+        <div class="featured-cover"></div>
+        <div class="featured-copy">
+          <p class="featured-title">Title of the Featured Book</p>
+          <p class="featured-summary">
+            Summary: This is a description of the book – blah blah blah – just
+            a few lines of text to match your wireframe.
+          </p>
+        </div>
+      </div>
+    
+      <section class="section-block featured-section">
+  <header class="section-header">
+    <h2>Featured book</h2>
+    <div class="rating" aria-label="4 out of 5 stars">★★★★☆</div>
+  </header>
+
+  <div class="featured-content">
+    <article class="featured-cover"></article>
+
+    <div class="featured-text">
+      <h3>Title of the Featured Book</h3>
+      <p>
+        Summary: this is the description of the book blah blah blah b  lahbl a hbla hblah vvblahvblahblahvblahblahvbla
+      </p>
+    </div>
+  </div>
+</section>
+-->
+    <section id="featured" class="section-block featured-section">
+  <div class="featured-layout">
+    <!-- Pink rectangle -->
+    <div class="featured-cover"></div>
+
+    <!-- Text on the right -->
+    <div class="featured-info">
+      <h2 class="featured-title">Featured Book</h2>
+
+      <div class="featured-stars" aria-label="4 out of 5 stars">
+        ★★★
+      </div>
+
+      <p class="featured-summary">
+        Summary: this is the description of the
+        book  blah blah blah b  lahbl a hbla hblah 
+        vvblahvblahblahvblahblahvblahblahvblahblahvblahvv blahvv blahblahv 
+      </p>
+    </div>
+  </div>
+</section>
+
+      <section class="section-block">
+  <header class="section-header">
+    <h3>If you like this, you might like…</h3>
+  </header>
+
+  <div class="card-grid card-grid--wrap">
+    <!-- 1: orange -->
+    <article class="book-card book-card--accent-2"></article>
+
+    <!-- 2: yellow -->
+    <article class="book-card book-card--accent-1"></article>
+
+    <!-- 3: pink -->
+    <article class="book-card book-card--accent-3"></article>
+
+    <!-- 4: pink -->
+    <article class="book-card book-card--accent-3"></article>
+
+    <!-- 5: orange -->
+    <article class="book-card book-card--accent-2"></article>
+
+    <!-- 6: yellow -->
+    <article class="book-card book-card--accent-1"></article>
+        <!--  <article class="book-card"></article>
+          <article class="book-card book-card--accent-1"></article>
+          <article class="book-card book-card--accent-2"></article>
+          <article class="book-card book-card--accent-1"></article> -->
+        </div>
+      </section>
+    </section>
+
+    <!-- Reviews / comments (third screen) -->
+    <section id="reviews" class="section section--reviews">
+      <header class="section-header">
+        
+      </header>
+
+      <ul class="review-list">
+        <li class="review-item">
+          <div class="avatar">JS</div>
+          <div class="review-content">
+            <div class="review-header">
+              <span class="review-name"></span>
+              <span class="rating">★★</span>
+            </div>
+            <p>
+              This is a commment of the book blah blah blah b  lahbl a hbla hblah vvblahvblahblahvblahblahvblahblahvblahblahvblahvv blahvv blahblahv 
+            </p>
+          </div>
+        </li>
+
+        <li class="review-item">
+          <div class="avatar">JS</div>
+          <div class="review-content">
+            <div class="review-header">
+              <span class="review-name"></span>
+              <span class="rating">★★</span>
+            </div>
+            <p>
+              This is a commment of the book blah blah blah b  lahbl a hbla hblah vvblahvblahblahvblahblahvblahblahvblahblahvblahvv blahvv blahblahv 
+            </p>
+          </div>
+        </li>
+
+      <li class="review-item">
+          <div class="avatar">JS</div>
+          <div class="review-content">
+            <div class="review-header">
+              <span class="review-name"></span>
+              <span class="rating">★★★★</span>
+            </div>
+            <p>
+              This is a commment of the book blah blah blah b  lahbl a hbla hblah vvblahvblahblahvblahblahvblahblahvblahblahvblahvv blahvv blahblahv 
+            </p>
+          </div>
+        </li>
+      
+
+      <li class="review-item">
+          <div class="avatar">JS</div>
+          <div class="review-content">
+            <div class="review-header">
+              <span class="review-name"></span>
+              <span class="rating">★★★</span>
+            </div>
+          </div>
+        </li>
+      </ul>
+
+      <button class="primary-button" type="button">
+        Message
+      </button>
+    </section>
+  </main>
+
+  <!-- Bottom tab bar nav (like the icons in your Figma) -->
+  <nav class="bottom-nav" aria-label="Primary">
+    <a href="#home" class="bottom-nav__link bottom-nav__link--active">
+      <span aria-hidden="true">🏠</span>
+      <span class="bottom-nav__label">Home</span>
+    </a>
+    <a href="#top-searched" class="bottom-nav__link">
+      <span aria-hidden="true">📈</span>
+      <span class="bottom-nav__label">Top</span>
+    </a>
+    <a href="#categories" class="bottom-nav__link">
+      <span aria-hidden="true">📚</span>
+      <span class="bottom-nav__label">Browse</span>
+    </a>
+    <a href="#featured" class="bottom-nav__link">
+      <span aria-hidden="true">⭐</span>
+      <span class="bottom-nav__label">Featured</span>
+    </a>
+    <a href="#reviews" class="bottom-nav__link">
+      <span aria-hidden="true">💬</span>
+      <span class="bottom-nav__label">Reviews</span>
+    </a>
+  </nav>
+
+  <script src="script.js"></script>
+  </div>
+</body>
+</html>
